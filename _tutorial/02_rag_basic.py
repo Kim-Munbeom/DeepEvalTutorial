@@ -55,7 +55,7 @@ bias_metric = BiasMetric(threshold=0.5, model=gemini_model)
 test_case = LLMTestCase(
     input="파리 에펠탑의 건설 연도는?",
     actual_output="에펠탑은 1889년에 완공되었습니다.",
-    expected_output="에펠탑은 1889년 파리 세계 박람회를 위해 건설되었습니다.",  # 정답
+    expected_output="에펠탑은 1889년 파리 세계 박람회를 위해 건설되었습니다.",
     retrieval_context=[
         "에펠탑은 1889년에 파리 세계 박람회를 기념하여 완공되었습니다.",
         "구스타브 에펠이 설계했습니다.",
